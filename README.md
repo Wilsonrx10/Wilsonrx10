@@ -1,9 +1,5 @@
 ## Olá! eu sou o Wilson Manuel, Desenvolvedor Web
 
-<div>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=wilsonrx10&show_icons=true&hide=contribs,prs&cache_seconds=86400&theme=radical"/> <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wilsonrx10&show_icons=true&hide=contribs,prs&cache_seconds=86400&theme=radical"/>
-</div>
 
 <div style="display: inline_block"><br>
   <img align="center" alt="Rafa-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
